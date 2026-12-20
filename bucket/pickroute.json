@@ -1,10 +1,10 @@
 {
-    "version": "1.2.4",
+    "version": "1.2.5",
     "description": "Free CS2 server picker and mobile data router for Windows.",
     "homepage": "https://sepd0x.github.io/pickroute/",
     "license": {
         "identifier": "Freeware",
-        "url": "https://github.com/Sepd0x/pickroute/blob/v1.2.4/LICENSE"
+        "url": "https://github.com/Sepd0x/pickroute/blob/v1.2.5/LICENSE"
     },
     "notes": [
         "Pickroute asks for admin rights when it starts: routes and firewall rules are system settings.",
@@ -13,8 +13,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Sepd0x/pickroute/releases/download/v1.2.4/Pickroute.exe",
-            "hash": "df94cc5a40db2daebfd8a8d85b6be2304482acbd5e621ba3f2684864a324414a"
+            "url": "https://github.com/Sepd0x/pickroute/releases/download/v1.2.5/Pickroute.exe",
+            "hash": "184bf3c4a7ce27b8bafe1f33ce9a494449b1e13932ffb19dc9058ebeca23937e"
         }
     },
     "bin": "Pickroute.exe",
